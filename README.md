@@ -14,3 +14,7 @@ Overall, the table above shows that x86-64 is actually faster than C when it com
 ![Example Screenshot](interface-programming-project/main/screenshots/screenshot_1.png)
 
 ![Test Screenshot](interface-programming-project/main/screenshots/screenshot_2.png)
+
+## Acknowledgements:
+* https://www.geeksforgeeks.org/cpp/clock-function-in-c-c/
+    - Used for the clock() function and how to use it to measure the execution time
