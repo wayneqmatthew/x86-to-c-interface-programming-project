@@ -2,6 +2,7 @@
 
 ## Comparative Execution Time:
 | **Vector Size** | **x86-64 Average Time** | **C Average Time** |
+|---|---|---|
 | 2<sup>20</sup> | 0.003100 seconds | 0.003567 seconds |
 | 2<sup>24</sup> | 0.050900 seconds | 0.060067 seconds |
 | 2<sup>30</sup> | 3.497667 seconds | 4.480000 seconds |
