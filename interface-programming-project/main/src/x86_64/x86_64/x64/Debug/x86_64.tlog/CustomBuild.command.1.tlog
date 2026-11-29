@@ -1,0 +1,2 @@
+^C:\USERS\WAYNE\DOWNLOADS\LBYARCH\INTERFACE-PROGRAMMING-PROJECT\MAIN\SRC\X86_64\X86_64\ASMFUNC.ASM
+C:\Users\wayne\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\nasm -f win64 asmfunc.asm
