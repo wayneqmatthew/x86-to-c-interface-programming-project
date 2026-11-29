@@ -1,3 +1,6 @@
+// Acknowledgements: https://www.geeksforgeeks.org/cpp/clock-function-in-c-c/
+// Used for the clock() function and how to use it to measure the execution time
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
