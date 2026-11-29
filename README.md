@@ -10,6 +10,6 @@
 Overall, the table above shows that x86-64 is actually faster than C when it comes to execution time. This becomes more evident, the larger the vector size is, which the jump with around 1 second difference in 2<sup>30</sup> vector size, with the other vector size being 2<sup>20</sup> and 2<sup>24</sup> having minimal difference when it comes to time. Moreover, this proves that as the data grows exponentially or the bigger the data, the higher the difference when it comes to execution time. 
 
 ## Screenshots:
-![Example Screenshot](main/screenshots/screenshot_1.png)
+![Example Screenshot](interface-programming-project/main/screenshots/screenshot_1.png)
 
-![Test Screenshot](main/screenshots/screenshot_2.png)
+![Test Screenshot](interface-programming-project/main/screenshots/screenshot_2.png)
